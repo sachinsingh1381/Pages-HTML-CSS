@@ -1,75 +1,239 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EMPLLO</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
-        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <link rel="stylesheet" href="style.css">
+  <title>Notes Buddy</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Bootstrap CSS (latest stable v5.3.3) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
-<body>
-    <div class="main">
-        <div class="navbar">
-            <div class="nav1">
-                <h1><span id="e">e</span><span id="m">m</span><span id="p">p</span><span id="l">l</span><span
-                        id="ll">l</span><span id="o">o</span></h1>
-                <p>formality Grammarly</p>
-            </div>
+<body class="bg-light">
 
-            <div class="nav2">
-                <span><label>Find a jobs</label><select></select></span>
-                <span> <label>Find a Company</label><select></select></span>
-                <span><label>Resources</label><select></select></span>
-            </div>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 px-3 shadow-sm">
+    <div class="container-fluid">
+      <!-- Brand -->
+      <a class="navbar-brand fw-bold text-info" href="#">Notes Buddy</a>
 
-            <div class="nav3"><button>Post a job</button>
-                <button id="sign">Sign up</button>
-                <i class="fa-regular fa-moon"></i>
-            </div>
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+        <!-- Center Menu -->
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <!-- Courses Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Courses
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Course 1</a></li>
+              <li><a class="dropdown-item" href="#">Course 2</a></li>
+              <li><a class="dropdown-item" href="#">Course 3</a></li>
+            </ul>
+          </li>
+
+          <!-- Datesheet -->
+          <li class="nav-item">
+            <a class="nav-link" href="#">Datesheet</a>
+          </li>
+
+          <!-- Change Log -->
+          <li class="nav-item">
+            <a class="nav-link" href="#">Change Log</a>
+          </li>
+        </ul>
+
+        <!-- Right Side Buttons -->
+        <div class="d-flex gap-2">
+          <!-- Search -->
+          <button class="btn btn-outline-light d-flex align-items-center gap-1">
+            <i class="bi bi-search"></i> Search
+          </button>
+
+          <!-- GitHub -->
+          <button class="btn btn-outline-light"><i class="bi bi-github"></i></button>
+          <!-- Instagram -->
+          <button class="btn btn-outline-light"><i class="bi bi-instagram"></i></button>
+          <!-- OpenAI -->
+          <button class="btn btn-outline-light"><i class="bi bi-openai"></i></button>
+          <!-- Palette -->
+          <button class="btn btn-outline-light"><i class="bi bi-palette"></i></button>
         </div>
-
-        <div class="heading">
-            <h1>Where you find top <span id="tech">tech jobs</span></h1>
-            <p>Browser <b>13,240</b> jobs from <b>15,345</b> companies.</p>
-            <div class="post">
-                <button><i class="fa-solid fa-rocket"></i>Post a job</button>
-                <button id="find"><i class="fa-solid fa-briefcase"></i>Find a job</button>
-            </div>
-            <div class="user-stats">
-                <div class="avatars">
-                    <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="User 1" />
-                    <img src="https://randomuser.me/api/portraits/women/2.jpg" alt="User 2" />
-                    <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="User 3" />
-                    <img src="https://randomuser.me/api/portraits/women/4.jpg" alt="User 4" />
-                    <img src="https://randomuser.me/api/portraits/women/5.jpg" alt="User 5" />
-                </div>
-                <p>Join <span>+104,813</span> job seekers using Emplo every month</p>
-            </div>
-        </div>
+      </div>
     </div>
-    <p class="pg">Featured Compaines <span>Your company here?</span></p>
-    <div class="box">
-        <div class="box1">
-            <h1><i class="fa-solid fa-cloud"></i>CloudFlare</h1>
-            <p>We help a built a better internet</p>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="container text-center my-5">
+    <h1 class="fw-bold"><span class="text-warning">Notes Buddy</span> is Your Academic GPS</h1>
+    <h2 class="text-secondary">Navigate Studies Effortlessly</h2>
+    <p class="lead">Embark on a journey of simplified education through syllabus, study materials, and course
+      essentials.</p>
+    <a href="#course"><button class="btn btn-info btn-lg text-white shadow">Browse Courses</button></a>
+  </div>
+
+  <section class="section-2 text-center py-5 bg-dark text-light">
+    <div class="container">
+      <div class="mb-5">
+        <h1 class="fw-bold">Welcome we have got your back</h1>
+        <p class="text-secondary">We provide the best features and services for you</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm border-0 bg-secondary text-light p-3">
+            <div class="card-body">
+              <div class="mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px"
+                  fill="#0d6efd">
+                  <path
+                    d="M480-120q-117 0-198.5-81.5T200-400q0-94 55.5-168.5T401-669q-20-5-39-14.5T328-708q-33-33-42.5-78.5T281-879q47-5 92.5 4.5T452-832q23 23 33.5 52t13.5 61q13-31 31.5-58.5T572-828q11-11 28-11t28 11q11 11 11 28t-11 28q-22 22-39 48.5T564-667q88 28 142 101.5T760-400q0 117-81.5 198.5T480-120Z" />
+                </svg>
+              </div>
+              <h5 class="card-title">Up-to-date Information</h5>
+              <p class="card-text text-light-50">Current, never outdated information you can rely on.</p>
+            </div>
+          </div>
         </div>
-        <div class="box2">
-            <h1><i class="fa-solid fa-circle-dollar-to-slot"></i>Crypto</h1>
-            <p>The place to buy,sell and pay with crypto</p>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm border-0 bg-secondary text-light p-3">
+            <div class="card-body">
+              <div class="mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px"
+                  fill="#198754">
+                  <path
+                    d="M480-400 40-640l440-240 440 240-440 240Zm0 160L63-467l84-46 333 182 333-182 84 46-417 227Z" />
+                </svg>
+              </div>
+              <h5 class="card-title">Secure & Reliable</h5>
+              <p class="card-text text-light-50">Your data is always safe with us.</p>
+            </div>
+          </div>
         </div>
-        <div class="box3">
-            <h1><i class="fa-solid fa-thumbs-up"></i>Fanatics</h1>
-            <p>We create connection for all fans around the world</p>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm border-0 bg-secondary text-light p-3">
+            <div class="card-body">
+              <div class="mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px"
+                  fill="#dc3545">
+                  <path d="M200-120v-80h560v80H200Zm0-160v-80h560v80H200Zm0-160v-80h560v80H200Z" />
+                </svg>
+              </div>
+              <h5 class="card-title">24/7 Support</h5>
+              <p class="card-text text-light-50">We’re here whenever you need us.</p>
+            </div>
+          </div>
         </div>
-        <div class="box4">
-            <h1><i class="fa-solid fa-spell-check"></i>Grammarly</h1>
-            <p>Improving lives by improving communication</p>
+
+        <!-- Card 4 -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm border-0 bg-secondary text-light p-3">
+            <div class="card-body">
+              <div class="mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px"
+                  fill="#fd7e14">
+                  <path
+                    d="M480-80q-82 0-155.5-31.5T198-198q-54-54-85-127.5T82-481q0-82 31.5-155.5T198-763q54-54 127.5-85T481-880q82 0 155.5 31.5T763-763q54 54 85 127.5T880-480q0 82-31.5 155.5T763-198q-54 54-127.5 85T480-80Z" />
+                </svg>
+              </div>
+              <h5 class="card-title">User Friendly</h5>
+              <p class="card-text text-light-50">Designed to be simple and intuitive.</p>
+            </div>
+          </div>
         </div>
+
+        <!-- Card 5 -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm border-0 bg-secondary text-light p-3">
+            <div class="card-body">
+              <div class="mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px"
+                  fill="#6610f2">
+                  <path
+                    d="M480-200q-116 0-198-82t-82-198q0-116 82-198t198-82q116 0 198 82t82 198q0 116-82 198t-198 82Z" />
+                </svg>
+              </div>
+              <h5 class="card-title">High Performance</h5>
+              <p class="card-text text-light-50">Fast, efficient, and optimized for you.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="card h-100 shadow-sm border-0 bg-secondary text-light p-3">
+            <div class="card-body">
+              <div class="mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px"
+                  fill="#20c997">
+                  <path
+                    d="M480-40q-91 0-171-34.5T166-166q-61-61-95.5-141T36-480q0-91 34.5-171T166-794q61-61 141-95.5T480-924q91 0 171 34.5T794-794q61 61 95.5 141T924-480q0 91-34.5 171T794-166q-61 61-141 95.5T480-40Z" />
+                </svg>
+              </div>
+              <h5 class="card-title">Scalable</h5>
+              <p class="card-text text-light-50">Grows with your needs effortlessly.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
+  </section>
+
+
+  <!-- Course Buttons -->
+  <div class="container mt-5" id="course">
+    <div class="row align-items-center">
+
+      <!-- Left Column -->
+      <div class="col-md-6 text-start">
+        <h3>Unleash Your Academic Odyssey</h3>
+        <p>Charting a course for university program</p>
+        <img src="https://images.pexels.com/photos/433333/pexels-photo-433333.jpeg" class="img-fluid rounded shadow"
+          style="max-width: 300px;" alt="Course Image">
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-md-6 d-grid gap-2">
+        <a href="course.html" class="btn btn-primary btn-sm" style="height: 10vh; align-content: center;">B.Tech</a>
+        <a href="bca.html" class="btn btn-primary btn-sm" style="height: 10vh; align-content: center;">BCA</a>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="container-fluid bg-dark py-3 mt-5">
+    <ul class="nav justify-content-center">
+      <li class="nav-item"><a href="#" class="nav-link px-2 text-light">Home</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-2 text-light">Features</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-2 text-light">Pricing</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-2 text-light">FAQs</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-2 text-light">About</a></li>
+    </ul>
+    <p class="text-center text-muted small mb-0">© 2025 Notes Buddy</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
 </body>
 
 </html>
